@@ -1,1 +1,1 @@
-Welcome to the xarty wiki!
+Wiki for installing the layout.
