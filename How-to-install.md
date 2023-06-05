@@ -3,7 +3,7 @@
 
 # PKL
 
-### This section will help you install the layout on [PKL (Portable Keyboard Layout)](https://github.com/Portable-Keyboard-Layout/Portable-Keyboard-Layout)
+#### This section will help you install the layout on [PKL (Portable Keyboard Layout)](https://github.com/Portable-Keyboard-Layout/Portable-Keyboard-Layout)
 
 Download the latest release of [pkl.zip](https://github.com/CarrieForle/xarty/releases/latest/download/pkl.zip) and unzip it.<br>
 Drag `Xarty` in `pkl` to `{where you installed PKL}/layouts`.<br>
@@ -26,7 +26,7 @@ Start `pkl.exe` and you can start using the layout.
 
 # EPKL
 
-### This section will help you install the layout on [EPKL (EPiKaL PKL)](https://github.com/DreymaR/BigBagKbdTrixPKL)
+#### This section will help you install the layout on [EPKL (EPiKaL PKL)](https://github.com/DreymaR/BigBagKbdTrixPKL)
 
 Download the latest release of [epkl.zip](https://github.com/CarrieForle/xarty/releases/latest/download/epkl.zip) and unzip it.<br>
 Drag `Xarty` in `epkl` to `{where you installed EPKL}/Layouts`.<br>
