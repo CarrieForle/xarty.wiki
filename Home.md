@@ -1,1 +1,1 @@
-[Wiki for installing the layout.](../How-to-install)
+[Wiki for installing the layout.](How-to-install)
