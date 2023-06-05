@@ -1,7 +1,9 @@
-- [PKL (Portable Keyboard Layout)](#PKL)
-- [EPKL (EPiKaL PKL)](#EPKL)
+- [PKL (Portable Keyboard Layout)](#PKL) [(?)](https://github.com/Portable-Keyboard-Layout/Portable-Keyboard-Layout)
+- [EPKL (EPiKaL PKL)](#EPKL) [(?)](https://github.com/DreymaR/BigBagKbdTrixPKL)
 
 # PKL
+
+### This section will help you install the layout on [PKL (Portable Keyboard Layout)](https://github.com/Portable-Keyboard-Layout/Portable-Keyboard-Layout)
 
 Download the latest release of [pkl.zip](pkl.zip) and unzip it.<br>
 Drag `Xarty` in `pkl` to `{where you installed pkl}/layouts`.<br>
@@ -23,6 +25,8 @@ Go back to the parent folder and open `pkl.ini`. Change the layout to `Xarty` (`
 Start `pkl.exe` and you can start using the layout.
 
 # EPKL
+
+### This section will help you install the layout on [EPKL (EPiKaL PKL)](https://github.com/DreymaR/BigBagKbdTrixPKL)
 
 Download the latest release of [epkl.zip](epkl.zip) and unzip it.<br>
 Drag `Xarty` in `epkl` to `{where you installed epkl}/Layouts`.<br>
