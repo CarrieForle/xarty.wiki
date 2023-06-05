@@ -1,2 +1,2 @@
-- [PKL (Portable Keyboard Layout)](../Installlation-on-PKL)
+- [PKL (Portable Keyboard Layout)](Installlation-on-PKL)
 - [EPKL (EPiKaL PKL)]()
