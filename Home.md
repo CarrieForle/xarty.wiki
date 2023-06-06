@@ -1,2 +1,2 @@
-- [Which downloads should I choose?](Choose-your-go-to-for-the-layout)<br>
+- [Which download should I choose?](Downloads-selection-guide)<br>
 - [How to install the layout](How-to-install)
