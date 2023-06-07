@@ -49,7 +49,7 @@ Go to the system tray > EPKL > Layout/Settings, or press the shortcut to open EP
 ![Screenshot for system tray](https://github.com/CarrieForle/xarty/assets/53133715/d24d8ad4-e266-4951-bbec-b2449cc1a249)
 
 Configure the settings to the following and click `Submit Layout Choice`. Confirm all the dialogs afterwards.
-![Screenshot for EPKL configuration settings](https://github.com/CarrieForle/xarty/assets/53133715/ea55a515-5dc6-45a0-967f-e8e038014c3a)
+![Screenshot for EPKL configuration settings. Main layout: Xarty, Layout type: VK, Keyboard type: ANSI, Variant/Locale if any: <none>, Mods if any: <none>. Leave the two text input bars beneath just they are](https://github.com/CarrieForle/xarty/assets/53133715/ea55a515-5dc6-45a0-967f-e8e038014c3a)
 EPKL will be automatically restarted and you can start using the layout.
 
 # AHK
