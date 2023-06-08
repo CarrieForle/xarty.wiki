@@ -1,1 +1,9 @@
-*TO-DO :)*
+### Short Answer: If you already have one of the supported programs installed. Just download the layout made for the said program.
+
+Ready-to-use layouts for the following apps are available. See [Release](https://github.com/CarrieForle/xarty/releases) for the downloads.
+- [PKL (Portable Keyboard Layout)](https://github.com/Portable-Keyboard-Layout/Portable-Keyboard-Layout)
+- [EPKL (EPiKaL PKL)](https://github.com/DreymaR/BigBagKbdTrixPKL)
+
+If you have not installed any, **you should go for EPKL**. EPKL is still maintained and publishing updates and it supports extend layers and a number of features. Even the GitHub page in PKL advocates to use EPKL instead of their software.<br>
+<br>
+However, As lightweight as EPKL is, It takes a lot more space (`49.50MiB`) than PKL (`1.80MiB`). It also takes 3 times more than PKL to be uncompressed. Well, if that's a issue for you.
