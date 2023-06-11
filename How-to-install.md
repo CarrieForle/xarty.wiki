@@ -52,6 +52,9 @@ Configure the settings to the following and click `Submit Layout Choice`. Confir
 ![Screenshot for EPKL configuration settings. Main layout: Xarty, Layout type: VK, Keyboard type: ANSI, Variant/Locale if any: <none>, Mods if any: <none>. Leave the two text input bars beneath just they are](https://github.com/CarrieForle/xarty/assets/53133715/ea55a515-5dc6-45a0-967f-e8e038014c3a)
 EPKL will be automatically restarted and you can start using the layout.
 
-# AHK
+# AHK (AutoHotKey)
 
-*TO-DO :)*
+**This section will help you run the layout with [AHK (AutoHotKey)](https://www.autohotkey.com)**
+
+`Xarty-extend.ahk` requires having AutoHotKey's version greater than v2. `Xarty.ahk` does not.<br>
+Download the latest release of either version of the [AHK script for the layout](https://github.com/CarrieForle/xarty/releases/latest/). Run it and you can start using the layout.
