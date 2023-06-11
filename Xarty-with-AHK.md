@@ -24,3 +24,5 @@ In a nutshell, you activate the extend layers with the extend key, optionally co
 ## Compose
 
 **The compose key** is the right Windows key (`RWin`). When you press the compose key, **nothing will happen**, not even the start menu will show up. `RWin` is completely lose its original functionality for compose feature, just like `CapsLock` for extend layer. To use compose feature, type one of the recognized sequence in `compose.ini` and press the compose key. Upon pressing, the sequence will be translated to the dedicated text. For example, `btw` is one of the sequence predefined in `compose.ini`. Type this sequence correctly (**it's [case sensitve](https://en.wikipedia.org/wiki/Case_sensitivity)**), followed by a press of compose key, and `btw` will be translated to `By the way`. You can modify `compose.ini` and create your own compose sequence (or delete the predefined ones). A restart of the layout is required for the change to be made into practice.
+
+*TO-DO*
