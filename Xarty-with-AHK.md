@@ -47,7 +47,30 @@ The translation is essentially enough backspace presses to remove the entire seq
 
 ## Compose.ini
 
-Under 2 condition will the script fail to load `compose.ini`:
+Under 3 condition will the script fail to load `compose.ini`:
 
 1. No read permission
 2. `=` is not present in one of the keypair.
+3. Any of the sequences is more than 10 letters.
+
+When `compose.ini` is failed to load, the script is terminated.<br>
+<br>
+When `compose.ini` is successfully loaded. The script will translate keypairs to sequence and its dedicated text. It assumes 1 keypair per line. The translation, from left to right, works as follows:
+
+1. Find the rightmost `=` until it reach a quotation mark (`'`, `"`) where between `=` and the quotation mark is arbitrary number of tabs and space or none. Treat this found `=` as **delimiter**.
+2. Save the string at the left of the delimiter. Trim the leading and trailing spaces and tabs. Save it as one of the recognized sequence.
+3. Save the string at the right of the delimiter. Trim the leading and trailing spaces and tabs. if its first and last character are the same quotation mark. remove them. Save it the dedicated text to the saved recognized sequence.
+
+Few things to note:
+
+- The script **does not ignore comments**. That is, anything after `#` or `;` is not ignored and will be a part of the translation.
+- The script does not escape character. This implies that you can't make either sequence or dedicated text contain newline.
+
+Example keypairs:
+
+- `+-  =  ±` => `+-` is sequence. `±` is its dedicated text.
+- `  name=CarrieForle => `name` is sequence. `CarrieForle` is its dedicated text.
+- `===lol` => `==` is sequence. `lol` is its dedicated text. (rightmost `=` as delimiter as there is no quotation mark)
+- `=="=lol" => `=` is sequence. `=lol` is its dedicated text. (rightmost `=` until reaching a quotation mark. Remove the outermost quotation mark at the right of delimiter)
+- `abc = "" = "" ` => `abc` is sequence. `" = "` is its dedicated text. (Reach a quotation mark after found `=`. Remove the outermost quotation mark)
+- `fail? =="="=` => `fail=` is sequence. `"="=` is its dedicated text. (Last character is not quotation mark, thus no removal)
