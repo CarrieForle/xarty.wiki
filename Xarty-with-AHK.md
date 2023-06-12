@@ -13,7 +13,7 @@ There is **a lot** to say about `Xarty-extend.ahk`. **That's actually why I wrot
 
 # Features
 
-`Xarty-extend.ahk` supports 3 extend layers and compose feature. You cannot customize the extend layers, but you can write your own text to compose with `compose.txt`, which will be automatically generated on the first run or when `compose.txt` is not found in the working folder. Refer [here]() for more details about `compose.txt`. 
+`Xarty-extend.ahk` supports 3 extend layers and compose feature. You cannot customize the extend layers, but you can write your own text to compose with `compose.txt`, which will be automatically generated on the first run or when `compose.txt` is not found in the working folder. Refer [here](#composetxt) for more details about `compose.txt`. 
 
 ## Extend Layers
 
@@ -45,25 +45,21 @@ For example, `btw` is one of the sequence predefined in `compose.txt`. Type this
 <br>
 The translation is essentially enough backspace presses to remove the entire sequence, and type the dedicated text, depend on the length of the dedicated text, the translation can take some time.
 
-## Compose.txt
+## compose.txt
 
-Under 3 condition will the script fail to load `compose.txt`:
+`compose.txt` is the file storing every keypairs for the compose feature. a keypair is essentially two strings. One is the key, and the other is the value. Every keys are unique, meaning that when we get to know the key, we can also know its to value since there is no other identical key pointing to a different value. This is essentially what compose feature is doing. By typing a unique sequence (key), the feature allows us to convert to another text (value).
+<br>
+Here is an example of keypairs:
+
+`=btw=By the way` => `btw` is the sequence, or the key. `By the way` is 
+`=name=CarrieForle` =>
+`=lol=(ﾟ∀。)` =>
+
+Under 2 conditions will the script fail to load `compose.txt`:
 
 1. No read permission
-2. `=` is not present in one of the keypair.
-3. Any of the sequences is more than 10 letters.
+2. No delimiter is found in one of the keypairs
 
-When `compose.txt` is failed to load, the script is terminated.<br>
-<br>
-When `compose.txt` is successfully loaded. The script will translate keypairs to sequence and its dedicated text. It assumes 1 keypair per line. The translation, from left to right, works as follows:
 
-1. Find the rightmost `=` until it reach a quotation mark (`'`, `"`) where between `=` and the quotation mark is arbitrary number of tabs and space or none. Treat this found `=` as **delimiter**.
-2. Save the string at the left of the delimiter. Trim the leading and trailing spaces and tabs. Save it as one of the recognized sequence.
-3. Save the string at the right of the delimiter. Trim the leading and trailing spaces and tabs. if its first and last character are the same quotation mark. remove them. Save it the dedicated text to the saved recognized sequence.
-
-Few things to note:
-
-- The script **does not ignore comments**. That is, anything after `#` or `;` is not ignored and will be a part of the translation.
-- The script does not escape character. This implies that you can't make either sequence or dedicated text contain newline.
 
 Example keypairs:
