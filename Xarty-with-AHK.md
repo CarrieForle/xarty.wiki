@@ -13,7 +13,7 @@ There is **a lot** to say about `Xarty-extend.ahk`. **That's actually why I wrot
 
 # Features
 
-`Xarty-extend.ahk` supports 3 extend layers and compose feature. You cannot customize the extend layers, but you can write your own text to compose with `compose.ini`, which will be automatically generated on the first run or when `compose.ini` is not found in the working folder. Refer [here]() for more details about `compose.ini`. 
+`Xarty-extend.ahk` supports 3 extend layers and compose feature. You cannot customize the extend layers, but you can write your own text to compose with `compose.txt`, which will be automatically generated on the first run or when `compose.txt` is not found in the working folder. Refer [here]() for more details about `compose.txt`. 
 
 ## Extend Layers
 
@@ -39,23 +39,23 @@ Few things to note:
 
 **Compose key** is the right Windows key (`RWin`). When you press compose key, **nothing will happen**, not even the start menu will show up. `RWin` completely lost its original functionality for compose feature, just like `CapsLock` for extend layer.<br>
 <br>
-To use compose feature, type one of the recognized sequence in `compose.ini` and press compose key (within 2 seconds after the moment sequence is finished). Upon pressing, the sequence will be translated to the dedicated text.<br>
+To use compose feature, type one of the recognized sequence in `compose.txt` and press compose key (within 2 seconds after the moment sequence is finished). Upon pressing, the sequence will be translated to the dedicated text.<br>
 <br>
-For example, `btw` is one of the sequence predefined in `compose.ini`. Type this sequence correctly (mind the case), followed by a press of compose key, and `btw` will be translated to `By the way`. You can modify `compose.ini` and create your own compose sequence (or delete the predefined ones). A restart of the layout is required for the change to be made into practice.<br>
+For example, `btw` is one of the sequence predefined in `compose.txt`. Type this sequence correctly (mind the case), followed by a press of compose key, and `btw` will be translated to `By the way`. You can modify `compose.txt` and create your own compose sequence (or delete the predefined ones). A restart of the layout is required for the change to be made into practice.<br>
 <br>
 The translation is essentially enough backspace presses to remove the entire sequence, and type the dedicated text, depend on the length of the dedicated text, the translation can take some time.
 
-## Compose.ini
+## Compose.txt
 
-Under 3 condition will the script fail to load `compose.ini`:
+Under 3 condition will the script fail to load `compose.txt`:
 
 1. No read permission
 2. `=` is not present in one of the keypair.
 3. Any of the sequences is more than 10 letters.
 
-When `compose.ini` is failed to load, the script is terminated.<br>
+When `compose.txt` is failed to load, the script is terminated.<br>
 <br>
-When `compose.ini` is successfully loaded. The script will translate keypairs to sequence and its dedicated text. It assumes 1 keypair per line. The translation, from left to right, works as follows:
+When `compose.txt` is successfully loaded. The script will translate keypairs to sequence and its dedicated text. It assumes 1 keypair per line. The translation, from left to right, works as follows:
 
 1. Find the rightmost `=` until it reach a quotation mark (`'`, `"`) where between `=` and the quotation mark is arbitrary number of tabs and space or none. Treat this found `=` as **delimiter**.
 2. Save the string at the left of the delimiter. Trim the leading and trailing spaces and tabs. Save it as one of the recognized sequence.
@@ -67,10 +67,3 @@ Few things to note:
 - The script does not escape character. This implies that you can't make either sequence or dedicated text contain newline.
 
 Example keypairs:
-
-- `+-  =  ±` => `+-` is sequence. `±` is its dedicated text.
-- `  name=CarrieForle` => `name` is sequence. `CarrieForle` is its dedicated text.
-- `===lol` => `==` is sequence. `lol` is its dedicated text. (rightmost `=` as delimiter as there is no quotation mark)
-- `=="=lol"` => `=` is sequence. `=lol` is its dedicated text. (rightmost `=` until reaching a quotation mark. Remove the outermost quotation mark at the right of delimiter)
-- `abc = "" = "" ` => `abc` is sequence. `" = "` is its dedicated text. (Reach a quotation mark after found `=`. Remove the outermost quotation mark)
-- `fail? =="="=` => `fail? =` is sequence. `"="=` is its dedicated text. (Last character is not quotation mark, thus no removal)
