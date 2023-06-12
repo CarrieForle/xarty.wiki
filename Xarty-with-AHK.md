@@ -69,8 +69,8 @@ Few things to note:
 Example keypairs:
 
 - `+-  =  ±` => `+-` is sequence. `±` is its dedicated text.
-- `  name=CarrieForle => `name` is sequence. `CarrieForle` is its dedicated text.
+- `  name=CarrieForle` => `name` is sequence. `CarrieForle` is its dedicated text.
 - `===lol` => `==` is sequence. `lol` is its dedicated text. (rightmost `=` as delimiter as there is no quotation mark)
-- `=="=lol" => `=` is sequence. `=lol` is its dedicated text. (rightmost `=` until reaching a quotation mark. Remove the outermost quotation mark at the right of delimiter)
+- `=="=lol"` => `=` is sequence. `=lol` is its dedicated text. (rightmost `=` until reaching a quotation mark. Remove the outermost quotation mark at the right of delimiter)
 - `abc = "" = "" ` => `abc` is sequence. `" = "` is its dedicated text. (Reach a quotation mark after found `=`. Remove the outermost quotation mark)
 - `fail? =="="=` => `fail? =` is sequence. `"="=` is its dedicated text. (Last character is not quotation mark, thus no removal)
