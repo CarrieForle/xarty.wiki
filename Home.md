@@ -1,3 +1,3 @@
 - [Which download should I choose?](Downloads-selection-guide)<br>
 - [How to install the layout](How-to-install)
-- [Xarty AHK (AutoHotKey) version guide and specification](Xarty-with-AHK)
+- [Xarty AHK (AutoHotKey) version details](Xarty-with-AHK)
