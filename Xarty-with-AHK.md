@@ -115,5 +115,67 @@ Under the following conditions, the script will fail to load `compose.txt` or a 
 3. No delimiter is found in keypairs.
 4. one of the key in keypairs is longer than 10 characters, as [mentioned here](#composetxt).
 
-When #2, #3, #4 happens, a dialog will pop up, asking you to terminate the script or ignore the invalid keypair and keep going.
+When #2, #3, #4 happens, a dialog will pop up, asking you to terminate the script or ignore the invalid keypair and keep going.<br>
+<br>
+At the end, take a look at my `compose.txt` to give you some customization ideas.
 
+```
+; This file is used to create compose key pairs
+; For details and specification, refer to https://github.com/CarrieForle/xarty/wiki/Xarty-with-AHK#composetxt
+
+='c=©
+.<=.≤
+.>=.≥
+.!=.≠
+=twf=🇹🇼
+
+; Right to left symbol
+=rtlrtl=‮
+
+=pi=π
+=inf=∞
+='r=®
+=tm=™
+=TM=™
+=ae=æ
+=-+=±
+=+-=±
+=*=×
+=/=÷
+='name=CarrieForle
+='mail=carriegardevoir@gmail.com
+='site=https://github.com/CarrieForle
+='site=github.com/CarrieForle
+=''twitch=https://twitch.tv/CarrieForle
+='twitch=twitch.tv/CarrieForle
+=x''=(´・ω・`)
+=x'=(`・ω・´)
+=x'>=(ゝ∀･)
+>x'=>(´≖◞౪◟≖)
+=x'!=Σ( ° △ °)
+=x'!!=(゜皿。)
+=x'bear= ฅʕ •ᴥ•ʔฅ 
+=x'cat=( =^･ω･^=)丿
+=x'Cat=( =ʘᆽʘ=)ʃ
+=x'cry= ( ಥ╭╮ಥ) 
+=x'Cry= ೭( ಥ﹏ಥ)೨
+=x'dance=♪♫ (＊ﾉ・◡・)ﾉ ♫♩ ┏(・o･＊)┛ ♫♪
+=x'Dance=♪～└[∵┌]└[･▥･]┘[┐∵]┘～♪
+=x'girl=(✿◠‿◠)
+=x'ha= σ`∀´)σ
+=x'owl=( のvの) c[_]
+=x'owo=( Θώθ)
+=x'Owo=( ʘωʘ)♥
+=x'panic=(((ﾟДﾟ;)))
+=x'joy=∩(●'‿'●)∩
+=x'Joy=∩(◕‿◕｡)∩～♪
+=x'lol=(ﾟ∀。)
+=x'thup=d( ^◇^)b
+=x'Thup=(b￣◇￣)b
+=x'what= ಠ_ಠ
+=x'why=ლ(ಠ益ಠ ლ)
+=x'Why=⊂(;⊙д⊙)つ
+=x'shock=(ʘ_ʘ;)
+=x'Shock=(ʘ言ʘ╬)
+=x'yo=ლ( • ̀ω•́ )っ
+```
