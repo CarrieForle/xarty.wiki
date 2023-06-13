@@ -70,7 +70,7 @@ Here is an example of keypairs:
 A few things to note:
 - The translation is literal, i.e., it does not remove the leading or trailing space and tabs. For example:<br>
   `>^ >  (= ^ =) ` → `^ ` is the key. `  (= ^ =) ` is the value.
-- You cannot have a key longer than **10 characters**. Remember the key starts at the **second character** because the first character defines the keypair's delimiter. For example: <br>
+- You cannot have a key longer than **10 characters**. Remember the key starts at the **second character** and the first character is to define the keypair's delimiter. For example: <br>
     `=thisisokay=good` ✅ `thisisokay` is the key. `good` is the value.<br>
     `=thisisnotok=bad` ❌ `thisisnotok is too long for a key (> 10).`
 - As [mentioned above](#Compose), case matters. `BTW` and `btw` are different, distinct keys.
