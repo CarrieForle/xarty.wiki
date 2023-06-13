@@ -67,7 +67,7 @@ Here is an example of keypairs:
 - `=name=CarrieForle` → `name` is the key. `CarrieForle` is the value
 - `>pi=>3.14159` → `pi=` is the key. `3.14159` is the value
 
-Few things to note:
+A few things to note:
 - The translation is literal, i.e., it does not remove the leading or trailing space and tabs. For example:<br>
   `>^ >  (= ^ =) ` → `^ ` is the key. `  (= ^ =) ` is the value.
 - You cannot have a key longer than **10 characters**. Remember the key starts at the **second character** because the first character defines the keypair's delimiter. For example: <br>
