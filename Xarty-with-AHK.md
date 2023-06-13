@@ -5,23 +5,27 @@ There are 2 [AHK (AutoHotKey)](https://www.autohotkey.com) versions available.
 - `Xarty.ahk`
 - `Xarty-extend.ahk`
 
-The difference between them is `Xarty-extend.ahk` has [**extend layer**](https://dreymar.colemak.org/layers-extend.html) and [**compose**](https://dreymar.colemak.org/layers-main.html#sequences) features, while `Xarty.ahk` is plainly remapping, which is [a lot simpler](https://github.com/CarrieForle/xarty/blob/main/layout/ahk/Xarty.ahk). There isn't too much for `Xarty.ahk`. Everything works like what you expect how a typical keyboard to work. For reference, You may refer to [the official AHK documentation](https://www.autohotkey.com/docs/v2/misc/Remap.htm) for more technical and specific details of the remapping.
+# `Xarty.ahk`
+
+`Xarty-extend.ahk` is the *enhanced* version of `Xarty.ahk`. `Xarty.ahk` implements only the layout, with a few shortcut to suspend (`Left Alt + Right Alt`), reload (`Ctrl + Shift + 5`) and terminate (<code>Ctrl + Shift + \`</code>) the script. The remapping detail is well written in [the official AHK documentation](https://www.autohotkey.com/docs/v2/misc/Remap.htm) if you interest.<br>
+<br>
 
 # `Xarty-extend.ahk`
 
-There is **a lot** to say about `Xarty-extend.ahk`. **That's actually why I wrote this Wiki in the first place.** The goal is to tell **what you should expect** when you are using this version of the layout, what how those fancy works, without having to learn AHK and [going through the rather awful spaghetti source code](https://github.com/CarrieForle/xarty/blob/main/layout/ahk/Xarty-with-extend.ahk). It's best to have an general idea about [extend layers](https://dreymar.colemak.org/layers-extend.html) and [compose](https://dreymar.colemak.org/layers-main.html#sequences) before you move onward, as a good implementation detail will be addressed.
+`Xarty-extend.ahk`, having the same shortcut, implements [**extend layer**](https://dreymar.colemak.org/layers-extend.html) and [**compose**](https://dreymar.colemak.org/layers-main.html#sequences) features. Allow a more flexible use of the keyboard. In contrast, it's advised that you understand the gist of these features before you use this version of the layout. Having a general idea about those, you may read onward to know how the features are implemented in `Xarty-extend.ahk`.
 
 # Features
 
-`Xarty-extend.ahk` supports 3 extend layers and compose feature. You cannot customize the extend layers, but you can write your own text to compose with `compose.txt`, which will be automatically generated on the first run or when `compose.txt` is not found in the working folder. Refer [here](#composetxt) for more details about `compose.txt`. 
+`Xarty-extend.ahk` supports 3 extend layers and compose feature. You cannot customize the extend layers, but you can write your own sequence for with `compose.txt`. `compose.txt` will be automatically generated on the first run or when `compose.txt` is not found in the working folder. Refer [this section](#composetxt) for more details about `compose.txt`. 
 
 ## Extend Layers
 
-There are 3 extend layers in `Xarty-extend.ahk`. Few things need to know:
+There are 3 extend layers in `Xarty-extend.ahk`. For this feature, a few keys are reserved:
 - `CapsLock` is **extend key**. Pressing it **will not** enable Caps Lock.
 - `Shift` and `Ctrl` are **modifier keys**. Their functionalities remain the same.
+- **You cannot change these keys** (without directly modifying the AHK script).
 
-Every extend layer shares the common features:
+Every extend layer shares some common features:
 
 - You activate the extend layer by pressing extend key. By a combination with different modifier keys, you activate a different extend layer. You essentially are choosing the extend layer you are activating by modifier key. The order you press extend key and modifier keys does not matter. You may press other keys when you are to activate the extend layer, this is not necessary, however.
 - Only 0 or 1 extend layer can be activated at a time.
@@ -39,7 +43,7 @@ Few things to note:
 
 **Compose key** is the right Windows key (`RWin`). When you press compose key, **nothing will happen**, not even the start menu will show up. `RWin` completely lost its original functionality for Compose, just like `CapsLock` for extend layer.<br>
 <br>
-To use Compose, type one of the recognized sequence in `compose.txt` and press compose key (within 2 seconds after the moment sequence is finished). Upon pressing, the sequence will be translated to the dedicated text.<br>
+To use Compose, type one of the recognized sequence in `compose.txt` and press compose key (within 2 seconds after the moment sequence is finished). Upon pressing, the sequence will be translated to the dedicated text. If you type a sequence not recognized by `compose.txt`, nothing will happen.<br>
 <br>
 For example, `btw` is one of the sequence predefined in `compose.txt`. Type this sequence correctly (mind the case), followed by a press of compose key, and `btw` will be translated to `By the way`. You can modify `compose.txt` and create your own Compose sequence (or delete the predefined ones). A restart of the layout is required for the change to be made into practice.<br>
 <br>
@@ -59,13 +63,17 @@ There are exceptions. If the first character of a line is `;`, space, tabs, or i
 
 Here is an example of keypairs:
 
-`=btw=By the way` → `btw` is the key. `By the way` is the value
-`=name=CarrieForle` → `name` is the key. `CarrieForle` is the value
-`>pi=>3.14159` → `pi=` is the key. `3.14159` is the value
+- `=btw=By the way` → `btw` is the key. `By the way` is the value
+- `=name=CarrieForle` → `name` is the key. `CarrieForle` is the value
+- `>pi=>3.14159` → `pi=` is the key. `3.14159` is the value
 
 Few things to note:
-- The translation is literal, i.e., It does not remove the leading or trailing space and tabs. For example:<br>
+- The translation is literal, i.e., it does not remove the leading or trailing space and tabs. For example:<br>
   `>^ >  (= ^ =) ` → `^ ` is the key. `  (= ^ =) ` is the value.
+- You cannot have a key longer than **10 characters**. Remember the key starts at the **second character** because the first character defines the keypair's delimiter. For example: <br>
+    `=thisisokay=good` ✅ `thisisokay` is the key. `good` is the value.<br>
+    `=thisisnotok=bad` ❌ `thisisnotok is too long for a key (> 10).`
+- As [mentioned above](#Compose), case matters. `BTW` and `btw` are different, distinct keys.
 - You cannot have an empty key (string length is 0) or an empty val as a keypair. For example:<br>
   `==!` → `==! is not a valid keypair.` (key is empty)
 - It is recommended to select a character that is not in the value as the delimiter of the keypair. This will greatly improve the readability so you won't be confused.<br>
@@ -79,13 +87,25 @@ Few things to note:
   =std=standard
   ...
   ```
+
 `std` is the key. `standard` is the value. (*not a wise choice of name, CPP*)
+- The longer key (longer text length) has higher precedence and will be checked first when a compose attempt happened. This is to make sure the longer text will not be hidden by shorter key when the key overlap. For example:<br>
+
+  ```
+  ...
+  =f=press F to pay respects
+  =don't f=lol
+  ...
+  ```
+
+  Typing `don't f` and press compose will output `lol`, not `don't press F to pay respects`.
 
 Under the following conditions, the script will fail to load `compose.txt` or a keypair:
 
 1. No read permission
 2. No delimiter is found in one of the keypairs
 3. No delimiter is found in keypairs
+4. one of the key in keypairs is longer than 10 characters, as [mentioned here](#compose.txt).
 
 When the second or the third happens, a dialog will pop up, asking you to terminate the script or ignore the invalid keypair and keep going.
 
