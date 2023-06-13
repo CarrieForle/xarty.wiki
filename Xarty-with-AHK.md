@@ -74,7 +74,7 @@ A few things to note:
     `=thisisokay=good` ✅ `thisisokay` is the key. `good` is the value.<br>
     `=thisisnotok=bad` ❌ `thisisnotok is too long for a key (> 10).`
 - As [mentioned above](#Compose-noun), case matters. `BTW` and `btw` are different, distinct keys.
-- You cannot have an empty key (string length is 0) or an empty val as a keypair. For example:<br>
+- You cannot have an empty key (string length is 0) or an empty value as a keypair. For example:<br>
   `==!` ❌ `==! is not a valid keypair.`
 - It is recommended to select a character that is not in the value as the delimiter of the keypair. This will greatly improve the readability so you won't be confused.<br>
 - You can use Unicode characters for both key and value for any number of keypairs. However, it's unadvised for to have a Unicode character as a delimiter, as the script will not catch this and likely fail to store the keypair correctly. For example:<br>
