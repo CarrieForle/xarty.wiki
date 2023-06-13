@@ -27,9 +27,11 @@ There are 3 extend layers in `Xarty-extend.ahk`. For this feature, a few keys ar
 
 Every extend layer shares some common features:
 
-- You activate the extend layer by pressing extend key. By a combination with different modifier keys, you activate a different extend layer. You essentially are choosing the extend layer you are activating by modifier key. The order you press extend key and modifier keys does not matter. You may press other keys when you are to activate the extend layer, this is not necessary, however.
+- You activate the extend layer by pressing extend key. By a combination with different modifier keys, you activate a different extend layer. You essentially are choosing the extend layer you are activating by modifier key.
+- The order you press extend key and modifier keys does not matter.
+- You may press other keys when you are to activate an extend layer, this is not necessary, however.
 - Only 0 or 1 extend layer can be activated at a time.
-- To have an extend layer stay active, keep pressing the extend key. Modifier keys are not required for it to stay active. **They are only mandatory at the moment of activating it.**
+- To have an extend layer stay active, keep pressing extend key. Modifier keys are not required for it to stay active. **They are only mandatory at the moment of activating it.**
 - To deactivate an extend layer, you can:
   - Release extend key.
   - Activate a different extend layer by pressing a different modifier key while extend key is kept pressed.
@@ -37,7 +39,7 @@ Every extend layer shares some common features:
 Few things to note:
 
 - Pressing extend key and both modifier keys is treated as if no modifier key is pressed, essentially activate the extend layer that required only extend key being pressed.
-- It's **not** necessary to press extend key and a modifier key **at the same time** to activate a different extend layer. While pressing extend key and a different modifier key can activate different extend layers. There's a 150±10ms window where you can release the modifier key and press extend key, which will still have the chosen extend layer activated.
+- It's **not** necessary to press extend key and a modifier key **at the same time** to activate a different extend layer. While pressing extend key and a different modifier key can activate different extend layers. There's a 150±10ms window where you can release the modifier key and press extend key and still make it activated.
 
 ## Compose (noun)
 
