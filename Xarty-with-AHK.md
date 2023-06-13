@@ -146,8 +146,6 @@ At the end, take a look at my `compose.txt` to give you some customization ideas
 ='mail=carriegardevoir@gmail.com
 ='site=https://github.com/CarrieForle
 ='site=github.com/CarrieForle
-=''twitch=https://twitch.tv/CarrieForle
-='twitch=twitch.tv/CarrieForle
 =x''=(´・ω・`)
 =x'=(`・ω・´)
 =x'>=(ゝ∀･)
