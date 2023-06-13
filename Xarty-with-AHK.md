@@ -43,11 +43,17 @@ Few things to note:
 
 **Compose key** is the right Windows key (`RWin`). When you press compose key, **nothing will happen**, not even the start menu will show up. `RWin` completely lost its original functionality for Compose, just like `CapsLock` for extend layer.<br>
 <br>
-To use Compose, type one of the recognized sequence in `compose.txt` and press compose key (within 2 seconds after the moment sequence is finished). Upon pressing, the sequence will be translated to the dedicated text. If you type a sequence not recognized by `compose.txt`, nothing will happen.<br>
+To use Compose, type one of the recognized sequence in `compose.txt` and press compose key. Upon pressing, the sequence will be translated to the dedicated text. If you type a sequence not recognized by `compose.txt`, nothing will happen.<br>
 <br>
 For example, `btw` is one of the sequence predefined in `compose.txt`. Type this sequence correctly (mind the case), followed by a press of compose key, and `btw` will be translated to `By the way`. You can modify `compose.txt` and create your own Compose sequence (or delete the predefined ones). A restart of the layout is required for the change to be made into practice.<br>
 <br>
 The translation is essentially enough backspace presses to remove the entire sequence, and type the dedicated text, depend on the length of the dedicated text, the translation can take some time.
+
+A few things to note:
+- Case matters. `BTW` is not `btw`.
+- You can do backspace, Compose will work that out. Although sometimes it's inaccurate, meaning the actual text and the text seen by the script can be out of sync, in which case you have to re-type the whole sequence.
+- backspace with `Ctrl`, `Alt`, `Ctrl + Shift`, `Ctrl + Alt`, `Ctrl + Shift + Alt` will reset Compose. Text navigation with arrow keys, `Home`, `End` will also reset Compose.
+- The moment after sequence is complete typing, you have **2 seconds** pressing compose key to have the translation happen. After that, Compose is reset.
 
 # compose.txt
 
