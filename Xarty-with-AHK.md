@@ -73,7 +73,7 @@ A few things to note:
 - You cannot have a key longer than **10 characters**. Remember the key starts at the **second character** and the first character is to define the keypair's delimiter. For example: <br>
     `=thisisokay=good` ✅ `thisisokay` is the key. `good` is the value.<br>
     `=thisisnotok=bad` ❌ `thisisnotok is too long for a key (> 10).`
-- As [mentioned above](#Compose), case matters. `BTW` and `btw` are different, distinct keys.
+- As [mentioned above](#Compose-noun), case matters. `BTW` and `btw` are different, distinct keys.
 - You cannot have an empty key (string length is 0) or an empty val as a keypair. For example:<br>
   `==!` ❌ `==! is not a valid keypair.`
 - It is recommended to select a character that is not in the value as the delimiter of the keypair. This will greatly improve the readability so you won't be confused.<br>
@@ -105,7 +105,7 @@ Under the following conditions, the script will fail to load `compose.txt` or a 
 1. No read permission.
 2. No delimiter is found in one of the keypairs.
 3. No delimiter is found in keypairs.
-4. one of the key in keypairs is longer than 10 characters, as [mentioned here](#compose.txt).
+4. one of the key in keypairs is longer than 10 characters, as [mentioned here](#composetxt).
 
 When #2, #3, #4 happens, a dialog will pop up, asking you to terminate the script or ignore the invalid keypair and keep going.
 
