@@ -75,7 +75,7 @@ Few things to note:
     `=thisisnotok=bad` ❌ `thisisnotok is too long for a key (> 10).`
 - As [mentioned above](#Compose), case matters. `BTW` and `btw` are different, distinct keys.
 - You cannot have an empty key (string length is 0) or an empty val as a keypair. For example:<br>
-  `==!` → `==! is not a valid keypair.` (key is empty)
+  `==!` ❌ `==! is not a valid keypair.`
 - It is recommended to select a character that is not in the value as the delimiter of the keypair. This will greatly improve the readability so you won't be confused.<br>
 - You can use Unicode characters for both key and value for any number of keypairs. However, it's unadvised for to have a Unicode character as a delimiter, as the script will not catch this and likely fail to store the keypair correctly. For example:<br>
   `=smile=😀` → `smile` is the key. `😀` is the value.
@@ -88,7 +88,7 @@ Few things to note:
   ...
   ```
 
-`std` is the key. `standard` is the value. (*not a wise choice of name, CPP*)
+  `std` is the key. `standard` is the value. (*not a wise choice of name, CPP*)
 - The longer key (longer text length) has higher precedence and will be checked first when a compose attempt happened. This is to make sure the longer text will not be hidden by shorter key when the key overlap. For example:<br>
 
   ```
@@ -102,10 +102,10 @@ Few things to note:
 
 Under the following conditions, the script will fail to load `compose.txt` or a keypair:
 
-1. No read permission
-2. No delimiter is found in one of the keypairs
-3. No delimiter is found in keypairs
+1. No read permission.
+2. No delimiter is found in one of the keypairs.
+3. No delimiter is found in keypairs.
 4. one of the key in keypairs is longer than 10 characters, as [mentioned here](#compose.txt).
 
-When the second or the third happens, a dialog will pop up, asking you to terminate the script or ignore the invalid keypair and keep going.
+When #2, #3, #4 happens, a dialog will pop up, asking you to terminate the script or ignore the invalid keypair and keep going.
 
