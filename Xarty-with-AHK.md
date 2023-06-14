@@ -5,18 +5,20 @@ There are 2 [AHK (AutoHotKey)](https://www.autohotkey.com) versions available.
 - `Xarty.ahk`
 - `Xarty-extend.ahk`
 
+In a nutshell, `Xarty-extend.ahk` is the enhanced version of `Xiart.ahk`.
+
 # `Xarty.ahk`
 
-`Xarty-extend.ahk` is the *enhanced* version of `Xarty.ahk`. `Xarty.ahk` implements only the layout, with a few shortcut to suspend (`Left Alt + Right Alt`), reload (`Ctrl + Shift + 5`) and terminate (<code>Ctrl + Shift + \`</code>) the script. The remapping detail is well written in [the official AHK documentation](https://www.autohotkey.com/docs/v2/misc/Remap.htm) if you interest.<br>
+`Xarty.ahk` implements only the layout and a few shortcut to suspend (`Left Alt + Right Alt`), reload (`Ctrl + Shift + 5`) and terminate (<code>Ctrl + Shift + \`</code>) the script. The remapping detail is well written in [the official AHK documentation](https://www.autohotkey.com/docs/v2/misc/Remap.htm) if you are interested.<br>
 <br>
 
 # `Xarty-extend.ahk`
 
-`Xarty-extend.ahk`, having the same shortcut, implements [**extend layer**](https://dreymar.colemak.org/layers-extend.html) and [**compose**](https://dreymar.colemak.org/layers-main.html#sequences) features. Allow a more flexible use of the keyboard. In contrast, it's advised that you understand the gist of these features before you use this version of the layout. Having a general idea about those, you may read onward to know how the features are implemented in `Xarty-extend.ahk`.
+`Xarty-extend.ahk`, having the same shortcut, implements [**extend layer**](https://dreymar.colemak.org/layers-extend.html) and [**compose**](https://dreymar.colemak.org/layers-main.html#sequences) features. Allow a more flexible use of the keyboard. In contrast, it's advised that you understand the gist of these features before you use this version of the layout. Having a general idea about those, reading onward to know how the features are implemented in `Xarty-extend.ahk`.
 
 # Features
 
-`Xarty-extend.ahk` supports 3 extend layers and compose feature. You cannot customize the extend layers, but you can write your own sequence for with `compose.txt`. `compose.txt` will be automatically generated on the first run or when `compose.txt` is not found in the working folder. Refer [this section](#composetxt) for more details about `compose.txt`. 
+`Xarty-extend.ahk` supports 3 extend layers and Compose feature. You cannot customize the extend layers, but you can write your own sequence for with `compose.txt`. `compose.txt` will be automatically generated on the first run or when `compose.txt` is not found in the working folder. Refer [this section](#composetxt) for more details about `compose.txt`. 
 
 ## Extend Layers
 
@@ -27,7 +29,7 @@ There are 3 extend layers in `Xarty-extend.ahk`. For this feature, a few keys ar
 
 Every extend layer shares some common features:
 
-- You activate the extend layer by pressing extend key. By a combination with different modifier keys, you activate a different extend layer. You essentially are choosing the extend layer you are activating by modifier key.
+- You activate the extend layer by pressing extend key. With a combination with different modifier keys, you activate a different extend layer. You essentially are choosing the extend layer you are activating by modifier key.
 - The order you press extend key and modifier keys does not matter.
 - You may press other keys when you are to activate an extend layer, this is not necessary, however.
 - Only 0 or 1 extend layer can be activated at a time.
