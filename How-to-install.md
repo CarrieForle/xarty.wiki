@@ -57,4 +57,4 @@ EPKL will be automatically restarted and you can start using the layout.
 **This section will help you run the layout with [AHK (AutoHotKey)](https://www.autohotkey.com)**
 
 \***`Xarty-extend.ahk` requires having AutoHotKey's version greater than v2. `Xarty.ahk` does not.**\*<br>
-Download the latest release of either version of the [AHK script for the layout](https://github.com/CarrieForle/xarty/releases/latest/). Run it and you can start using the layout.
+Download the latest release of either version of the [AHK script for the layout](https://github.com/CarrieForle/xarty/releases/latest/download/ahk.zip) and unzip it. You will see 2 scripts, both of which implements the layout. Run either of them and you can start using the layout.
