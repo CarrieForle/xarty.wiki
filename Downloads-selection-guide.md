@@ -9,4 +9,4 @@ If you have not installed any, **you should go for EPKL**. EPKL is still maintai
 <br>
 However, As lightweight as EPKL is, It takes a lot more space (`49.50MiB`) than PKL (`1.80MiB`). It also takes 3 times more than PKL to be uncompressed. If you just want to type with this layout and nothing more. You can consider PKL.<br>
 <br>
-AHK on the other hand, is still in testing, therefore a potential breaking bug likely exists. And yes, I'm referring to my script. On the other hand, it has extend layer and compose, and is far more lightweight than EPKL. If you know AHK scripting, I encourage you to download the AHK script (and help me find and fix the potential bugs and issue a patch. ***Free labor***).
+AHK on the other hand, is still in test stage. But the feature it has is comparable to EPKL, implementing extend layers and compose, while being very light.
