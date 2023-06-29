@@ -14,11 +14,20 @@ In a nutshell, `Xarty-extend.ahk` is the enhanced version of `Xiart.ahk`.
 
 # `Xarty-extend.ahk`
 
-`Xarty-extend.ahk`, having the same shortcut, implements [**extend layer**](https://dreymar.colemak.org/layers-extend.html) and [**compose**](https://dreymar.colemak.org/layers-main.html#sequences) features. Allow a more flexible use of the keyboard. In contrast, it's advised that you understand the gist of these features before you use this version of the layout. Having a general idea about those, reading onward to know how the features are implemented in `Xarty-extend.ahk`.
+`Xarty-extend.ahk`, having the same shortcut, implements [**extend layer**](https://dreymar.colemak.org/layers-extend.html) and [**compose**](https://dreymar.colemak.org/layers-main.html#sequences) features. Allow a more flexible use of the keyboard. In contrast, it's advised that you understand the gist of these features before you use this version of the layout. Having a general idea about those, reading onward to know how the features are implemented in `Xarty-extend.ahk`.<br>
+<br>
+On startup, the script will generate 2 files.
+
+- compose.txt
+- xarty_config.ini
+
+When the script cannot find any of the files, a new corresponding one is generated.<br>
+<br>
+`compose.txt` is explained later in the page. `xarty_config.ini` is the configuration file for the script. There are descriptions for each property in the file, and I'm not writing that again in Wiki.
 
 # Features
 
-`Xarty-extend.ahk` supports 3 extend layers and Compose feature. You cannot customize the extend layers, but you can write your own sequence for with `compose.txt`. `compose.txt` will be automatically generated on the first run or when `compose.txt` is not found in the working folder. Refer [this section](#composetxt) for more details about `compose.txt`. 
+`Xarty-extend.ahk` supports 3 extend layers and Compose feature. You cannot customize the extend layers, but you can write your own sequence for with `compose.txt`. Refer [this section](#composetxt) for more details about `compose.txt`. 
 
 ## Extend Layers
 
@@ -45,7 +54,7 @@ Few things to note:
 
 ## Compose (noun)
 
-**Compose key** is the right Windows key (`RWin`). When you press compose key, **nothing will happen**, not even the start menu will show up. `RWin` completely lost its original functionality for Compose, just like `CapsLock` for extend layer.<br>
+**Compose key** is `AppsKey` (the key right to right Windows key). When you press compose key, **nothing will happen**. `Appskey` completely lost its original functionality for Compose, just like `CapsLock` for extend layer.<br>
 <br>
 To use Compose, type one of the recognized sequence in `compose.txt` and press compose key. Upon pressing, the sequence will be translated to the dedicated text. If you type a sequence not recognized by `compose.txt`, nothing will happen.<br>
 <br>
