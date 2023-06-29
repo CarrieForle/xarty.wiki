@@ -50,7 +50,7 @@ Every extend layer shares some common features:
 Few things to note:
 
 - Pressing extend key and both modifier keys is treated as if no modifier key is pressed, essentially activate the extend layer that required only extend key being pressed.
-- It's **not** necessary to press extend key and a modifier key **at the same time** to activate a different extend layer. While pressing extend key and a different modifier key can activate different extend layers. There's a 150±10ms window where you can release the modifier key and press extend key and still make it activated.
+- It's **not** necessary to press extend key and a modifier key **at the same time** to activate a different extend layer. While pressing extend key and a different modifier key can activate different extend layers. There's a small window where you can release the modifier key and press extend key and still make it activated.
 
 ## Compose (noun)
 
@@ -66,7 +66,7 @@ A few things to note:
 - Case matters. `BTW` is not `btw`.
 - You can do backspace, Compose will work that out. Although sometimes it's inaccurate, meaning the actual text and the text seen by the script can be out of sync, in which case you have to re-type the whole sequence.
 - backspace with `Ctrl`, `Alt`, `Ctrl + Shift`, `Ctrl + Alt`, `Ctrl + Shift + Alt` will reset Compose. Text navigation with arrow keys, `Home`, `End` will also reset Compose.
-- The moment after sequence is complete typing, you have **2 seconds** pressing compose key to have the translation happen. After that, Compose is reset.
+- The moment after sequence is complete typing, you have a window for pressing compose key to have the translation happen. After that, Compose is reset.
 
 # compose.txt
 
@@ -89,9 +89,7 @@ Here is an example of keypairs:
 A few things to note:
 - The translation is literal, i.e., it does not remove the leading or trailing space and tabs. For example:<br>
   `>^ >  (= ^ =) ` → `^ ` is the key. `  (= ^ =) ` is the value.
-- You cannot have a key longer than **10 characters**. Remember the key starts at the **second character** and the first character is to define the keypair's delimiter. For example: <br>
-    `=thisisokay=good` ✅ `thisisokay` is the key. `good` is the value.<br>
-    `=thisisnotok=bad` ❌ `thisisnotok is too long for a key (> 10).`
+- You cannot have a key longer than **20 characters**. Remember the key starts at the **second character** and the first character is to define the keypair's delimiter.
 - As [mentioned above](#Compose-noun), case matters. `BTW` and `btw` are different, distinct keys.
 - You cannot have an empty key (string length is 0) or an empty value as a keypair. For example:<br>
   `==!` ❌ `==! is not a valid keypair.`
